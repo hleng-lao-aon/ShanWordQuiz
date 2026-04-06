@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/dialog_bg">
+
+    <!-- Green circle check -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/checkbox_on_background"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Myanmar text -->
+    <TextView
+        android:id="@+id/dialogMessageTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ထုၵ်ႇယဝ်ႉၶႃႈ"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- English text -->
+    <TextView
+        android:id="@+id/dialogMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You guessed it right!"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/correctAnswerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:paddingTop="8dp"/>
+    <!-- NEXT button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="140dp"
+        android:layout_height="45dp"
+        android:text="NEXT"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3F51B5"/>
+
+</LinearLayout>
