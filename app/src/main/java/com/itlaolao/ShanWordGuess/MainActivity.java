@@ -73,7 +73,7 @@ public class MainActivity extends AppCompatActivity {
         questions.put("ႁူင်းႁဵၼ်းလူင်မု", new String[]{"ႁူင်း","ႁဵၼ်း","လူင်","မု"});
         questions.put("ၵဝ်တေသွၼ်မႂ်း", new String[]{"ၵဝ်","တေ","သွၼ်","မႂ်း"});
         questions.put("ၶတ်းၸႂ်တႃႇဝၼ်းမိူဝ်းၼႃႈ", new String[]{"ၶတ်း","ၸႂ်","တႃႇ","ဝၼ်း","မိူဝ်း","ၼႃႈ"});
-        questions.put("မႂ်းၼၢင်းတိုၼ်းႁၢင်ႈလီ", new String[]{"ဢေး","ၼၢင်း","မႂ်း","တိုၼ်း","ႁၢင်ႈ","လီ"});
+        questions.put("ဢေးၼၢင်းမႂ်းတိုၼ်းႁၢင်ႈလီ", new String[]{"ဢေး","ၼၢင်း","မႂ်း","တိုၼ်း","ႁၢင်ႈ","လီ"});
         questions.put("ဝၼ်းယဝ်ႉဝၼ်း", new String[]{"ဝၼ်း","ယဝ်ႉ","ဝၼ်း"});
         questions.put("ဢပုမ်ႇပွတ်းပိတ်း", new String[]{"ဢ","ပုမ်ႇ","ပွတ်း","ပိတ်း"});
 
